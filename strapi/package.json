@@ -1,0 +1,22 @@
+{
+  "name": "strapi-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "strapi build",
+    "develop": "strapi develop",
+    "start": "strapi start"
+  },
+  "dependencies": {
+    "@strapi/plugin-users-permissions": "^5.0.0",
+    "@strapi/strapi": "^5.0.0",
+    "pg": "^8.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "styled-components": "^6.1.13"
+  },
+  "engines": {
+    "node": ">=20.0.0 <=24.x.x"
+  }
+}
